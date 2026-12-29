@@ -4,14 +4,14 @@
     "\"alguien me recomienda\"",
     "\"me recomiendan\"",
     "\"qué me recomiendan\"",
-    "\"alguien conoce\"",
-    "\"alguien sabe\"",
-    "\"alguien ha usado\"",
-    "\"alguien ha implementado\"",
     "\"recomendaciones de\"",
-    "\"busco socio\"",
-    "\"estoy buscando una empresa\"",
-    "\"necesito ayuda con\""
+    "\"busco proveedor\"",
+    "\"buscamos proveedor\"",
+    "\"busco consultora\"",
+    "\"implementar un CRM\"",
+    "\"estamos evaluando\"",
+    "\"quién me puede ayudar\"",
+    "\"alguien que me ayude\""
   ],
   "patronesPedido": [
     "recomiend",
@@ -28,7 +28,13 @@
     "sugieren",
     "sugerencia",
     "opinan",
-    "consejo"
+    "consejo",
+    "proveedor",
+    "consultor",
+    "evaluando",
+    "implementar",
+    "quién me puede",
+    "que me ayude"
   ],
   "patronesDescarte": [
     "#opentowork",
